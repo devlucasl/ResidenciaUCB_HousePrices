@@ -1,4 +1,4 @@
-# 🏠 ResidenciaUCB — House Prices
+# Machine Learning (Regressão) — House Prices
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/devlucasl/ResidenciaUCB_HousePrices/blob/main/ResidenciaUCB_HousePrices_%5BLucasGabriel%5D.ipynb)
 
@@ -8,7 +8,7 @@ O objetivo é construir um modelo capaz de prever o valor de venda de imóveis (
 
 ---
 
-## 📌 Objetivo
+## Objetivo
 
 O projeto tem como principal objetivo aplicar técnicas de **Análise de Dados e Machine Learning** para estimar o preço de venda de imóveis.
 
@@ -54,7 +54,7 @@ A variável `SalePrice` não está presente no conjunto de teste e deve ser prev
 
 ---
 
-## 🔍 Análise Exploratória dos Dados
+## Análise Exploratória dos Dados
 
 O notebook realiza uma análise exploratória para entender o comportamento das variáveis antes da etapa de modelagem.
 
@@ -74,7 +74,7 @@ As visualizações são construídas principalmente com **Matplotlib** e **Seabo
 
 ---
 
-## 🧹 Pré-processamento
+## Pré-processamento
 
 Antes do treinamento dos modelos são realizadas diversas etapas de preparação dos dados.
 
